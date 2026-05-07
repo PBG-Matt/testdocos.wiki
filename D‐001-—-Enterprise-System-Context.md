@@ -1,5 +1,3 @@
-Welcome to the testdocos wiki!
-
 ```mermaid
 flowchart TB
     Users["PBG Users\nStaff, leadership, engineers, admins"]
