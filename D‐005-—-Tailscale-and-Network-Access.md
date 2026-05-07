@@ -10,7 +10,8 @@ flowchart TB
         Subnet110["10.157.110.0/24\nAdditional internal services"]
         ProxmoxNodes["Proxmox nodes\npve1-pve4 :8006"]
         NAS["Synology NAS\nTailscale/private access"]
-        Apps["Internal apps\nOutline, IMS, Open WebUI, Grafana, etc."]
+        Apps["Internal apps\nOutline, IMS, Open WebUI,'
+         Grafana, etc."]
         Protege["ProtegeWX\n10.157.110.42"]
     end
 
